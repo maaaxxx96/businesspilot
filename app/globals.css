@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@source not "../BusinessMetrics.html";
+:root{color:#172938;background:#f5f8fa;font-family:Inter,"Segoe UI",sans-serif;font-size:15px}
+body{margin:0}button,select{cursor:pointer} input,select{min-width:0;width:100%;border:1px solid #dce5e8;background:#fff;border-radius:8px;padding:.56rem .7rem;color:#172938}
+input:focus,select:focus{outline:2px solid #0f8879;outline-offset:1px}
+label{display:grid;gap:.32rem;font-size:.83rem;font-weight:600;color:#425560}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.7rem;border-bottom:1px solid #e8eef0;white-space:nowrap}th{font-size:.77rem;color:#526773;font-weight:650}td{font-size:.86rem}
+summary{cursor:pointer;font-weight:650}h1,h2,h3{letter-spacing:-.025em}
+@media print{body{background:white}aside,header,.no-print,button{display:none!important}.layout{display:block!important}main{padding:0!important}.print-card{break-inside:avoid}table{font-size:10pt}th,td{white-space:normal}}
+
